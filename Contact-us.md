@@ -1,1 +1,1 @@
-Want to reach us, we'd love to hear from you! Email: panicbutton AT amnesty DOT org
+Want to reach us, [We'd love to hear from you!](mailto: panicbutton AT amnesty DOT org)
