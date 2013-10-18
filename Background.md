@@ -1,1 +1,0 @@
-Panic Button is a mobile phone application that alerts a user’s pre-selected contacts that they are in an emergency. The app has been designed for Human Rights Defenders (HRDs) and other individuals at risk and Amnesty International areope to continue to develop it towards an initial release in June 2013.
