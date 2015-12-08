@@ -259,7 +259,7 @@ After changing the Haptic Feedback option the user should be offered to do the t
 
  - Headphone pin removal
  - Fall detection
- - 
+ - Android Launcher Widgets
 
 ## 4. Alert/Alarm Mode Research
 
