@@ -1,14 +1,14 @@
 # Panic Button
 
-[1. What is Panic Button?]
-[2. Design & UX]
-[3. Security and Risk Assessment]
-[4. Contact us]
+[[1. What is Panic Button?]]
+[[2. Design & UX]]
+[[3. Security and Risk Assessment]]
+[[4. Contact us]]
 
 ## On the tech side
 
-[Application Flow Diagram]
-[Initiatives]
+[[Application Flow Diagram]]
+[[Initiatives]]
 
 ## Get Involved
 
