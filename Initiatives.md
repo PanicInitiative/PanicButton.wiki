@@ -161,10 +161,21 @@ Include in the Advanced Settings as "Deactivate Power Button Trigger". Maybe as 
 
 #### Implementation Notes
 
- * Change trigger pattern
-      - Number of first clicks (default is 4)
-      - Guard time duration (currently 2 seconds)
-      - Number of confirmation clicks (default is 1)
+##### Pattern
+
+ - Initial Presses (Number of presses needed to trigger the alarm. Increasing the number of initial presses can help reduce false alarms. Also note that some devices might not detect the first press.)
+
+    4 presses / (default) 5 presses  / 6 presses / 7 presses
+
+ - Initial Time (Time to complete the number of initial presses. Decreasing this number might create problems with detecting multiple presses with certain devices.)
+
+   4 sec / 5 sec / (default) 6 sec / 7 sec / 8 sec
+
+ - Confirmation Wait Time (Time to wait until the confirmation press. This wait will help avoid false alarms. You can try to augment it if you experience false alarms.)
+
+    1 sec / (default) 2 sec / 3 sec / 4 sec
+
+  [ Cancel ]   [ Test and Save ]   [ Save without Testing ] (-> Warning "You have changed the trigger pattern and have chosen not to test your new settings. Are you sure you want to continue? [ Go back and Test ] [ Continue without Testing ]
 
 After changing the Haptic Feedback option the user should be offered to do the trigger exercise again.
 
@@ -232,28 +243,25 @@ See Trigger Pattern diagram:
 
 #### Implementation Notes
 
-Haptic Feedback options:
 
- - Alert sending vibration
-     + Long vibration (current)
-     + Three short - pause - Three short
-     + SOS: Three short - Three long - Three short
-     + None (warn user about this)
+### Advanced Settings
+#### Trigger Settings
 
- - Confirmation vibration
-     + Long vibration (current)
-     + Short vibration
-     + None (warn user about this)
+##### Vibration
 
- - NOT Confirmed vibration
-     + None (current)
-     + Three Fast Short
+ - Confirmation Wait Vibration (Vibration pattern during the wait time until the confirmation press).
+    (X) (default) Vibrate Continuously
+    (  ) Vibrate Every Second
 
-After changing the Haptic Feedback option the user should be offered to do the trigger exercise again.
+ - Alarm Sending Confirmation (Vibration pattern to confirm the alarm has been activated. Choosing a recognisable pattern can help you be reassured that the alert has been sent, or identify better potential false alarms).
+    (X) (default) Long Vibration
+    (  ) Repeated Short Vibrations
+    (  ) Three short - pause - Three short
+    (  ) SOS: Three short - Three long - Three short
+    (  ) None
 
- - Vibration for confirm + vibration for activated
- - Countdown Vibration + long active or 3 short cancel
- - Countdown (O) Vibration + long active or 3 short cancel
+  [ Cancel ]   [ Test and Save ]   [ Save without Testing ] (-> Warning "You have changed the trigger pattern and have chosen not to test your new settings. Are you sure you want to continue? [ Go back and Test ] [ Continue without Testing ]
+
 
 ## 3. New Trigger Research
 
